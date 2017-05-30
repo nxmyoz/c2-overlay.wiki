@@ -1,5 +1,3 @@
-# Kernel
-
 The ODROID C2 is a Amlogic S905 based SBC.
 
 As of the Linux kernel version 4.11 these following kernel config parameters must be set in order to have as much support of S905 as possible:
